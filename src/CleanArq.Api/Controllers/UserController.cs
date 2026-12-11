@@ -24,6 +24,7 @@ namespace CleanArq.Api.Controllers
         [HttpGet, Route("GetAllUser")]
         public async Task<IActionResult> GetAllUser([FromServices] IGetAllUserQuery qry)
         {
+            //test comment
             var data = await qry.Execute();
             return StatusCode(200, ResponseApiService.Response(200, "Ejecución exitosa", data));
         }
